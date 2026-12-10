@@ -1,0 +1,10 @@
+# Archivos de estado y caché de Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Credenciales y variables sensibles
+*.json
+.env
+*.secrets.tfvars

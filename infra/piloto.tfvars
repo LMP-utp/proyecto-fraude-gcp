@@ -1,0 +1,9 @@
+project_id             = "payflow-fraude-piloto2"
+region                 = "us-central1"
+environment            = "piloto"
+vpc_cidr               = "10.0.0.0/16"
+min_replicas           = 2
+max_replicas           = 6
+target_cpu_utilization = 60
+db_tier                = "db-f1-micro"
+budget_amount          = 30
